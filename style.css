@@ -1,0 +1,103 @@
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+.wrapper {
+    background-color: chocolate;
+}
+
+h1 { 
+    text-align: center;
+    color:aqua;
+    text-transform: uppercase;
+	font-size: 60px;
+}
+
+body {
+  font-family: "Special Gothic Expanded One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.gaem-box {
+	background-color:darkseagreen;
+	width: 1500px;
+	margin: 0 auto;
+	padding-left: 20px;
+	padding-right: 20px;
+	padding-top: 40px;
+	padding-bottom: 20px;
+}
+
+h2 {
+	text-align: center;
+	color: rgb(23, 67, 222);
+	font-size: 50px;
+	margin-bottom: 30px;
+}
+
+img {
+	width: 400px;
+	margin-right: 20px;
+}
+
+.bssim {
+	display: flex;
+	margin-bottom: 25px;
+}
+
+p {
+	margin-bottom: 10px;
+	line-height:22px;
+}
+h3 {
+	color:chartreuse;
+	font-size: 25px;
+	font-weight:bold;
+}
+
+ul {
+	padding: 20px;
+	line-height: 20px;
+}
+
+.midgeam {
+	display: flex;
+}
